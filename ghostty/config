@@ -1,1 +1,4 @@
 theme = Vesper
+scrollbar = never
+macos-icon = xray
+font-size = 14
