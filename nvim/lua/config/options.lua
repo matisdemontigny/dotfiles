@@ -3,6 +3,8 @@ local opt = vim.opt
 opt.smartcase = true
 opt.ignorecase = true
 
+opt.hlsearch = false
+
 opt.clipboard = "unnamedplus"
 
 opt.relativenumber = true
