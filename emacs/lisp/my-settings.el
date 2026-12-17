@@ -14,6 +14,8 @@
 
 (electric-pair-mode 1)
 
+(setq inhibit-startup-screen t)
+
 ;; ----- Custom variables -----
 (custom-set-variables
  '(package-selected-packages '(evil)))
