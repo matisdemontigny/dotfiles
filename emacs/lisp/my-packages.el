@@ -1,4 +1,5 @@
 ;; -*- lexical-binding: t; -*-
+
 ;; ----- Package manager -----
 (require 'package)
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/"))
@@ -14,8 +15,6 @@
   :init
   (setq evil-want-keybinding nil) ; needed for evil-collection
   :config
-  (evil-set-leader 'normal (kbd "SPC"))
-  (evil-global-set-key 'normal (kbd "<leader>s") 'save-buffer)
   (evil-mode 1))
 
 (use-package evil-collection
