@@ -108,6 +108,7 @@ gaps.outer.right =      0
     alt-enter = 'exec-and-forget open -a ghostty'
 		alt-b = 'exec-and-forget open -a zen'
 		alt-s = 'exec-and-forget open -a spotify'
+		alt-e = 'exec-and-forget open -a emacs'
 
 		alt-f = 'fullscreen'
 
