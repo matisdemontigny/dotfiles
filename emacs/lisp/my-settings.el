@@ -9,6 +9,8 @@
 
 (set-frame-font "GeistMono NF 14")
 
+(blink-cursor-mode -1)
+
 (setq display-line-numbers-type 'relative)
 (global-display-line-numbers-mode 1)
 
