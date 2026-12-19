@@ -3,5 +3,8 @@ nvim/lazy-lock.json
 emacs/elpa
 emacs/eln-cache
 emacs/auto-save-list
-
+emacs/custom.el
+emacs/projects.eld
+emacs/transient/
+emacs/tree-sitter/
 *.*~
