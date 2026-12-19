@@ -1,12 +1,11 @@
 # --- Editor ---
 export EDITOR=nvim
-export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 
 # --- Completion ---
 autoload -Uz compinit && compinit
 
 # --- Keymap (viins) ---
-bindkey -v          # keep before fzf init so its bindings apply in insert mode
+bindkey -v
 
 # --- History ---
 HISTFILE="$HOME/.zsh_history"
@@ -17,25 +16,16 @@ setopt HIST_IGNORE_DUPS
 setopt HIST_IGNORE_SPACE
 setopt HIST_EXPIRE_DUPS_FIRST
 
-# needs fzf >= 0.48
-source <(fzf --zsh)
-
 # --- Aliases ---
 # FS and terminal
 alias c='clear'
 alias x='exit'
-alias l='lsd --group-directories-first --color=always'
-alias la='l -alg'
-alias ll='l -lg'
+alias l='ls -G --color=always'
+alias la='l -al'
+alias ll='l -l'
 alias ..='cd ..'
 alias ...='cd ../..'
 alias ....='cd ../../..'
-alias pd='cd - > /dev/null'
-alias tree='lsd --tree'
-
-# bat
-alias cat='bat'
-alias rg='batgrep'
 
 # editor
 alias e='$EDITOR'
