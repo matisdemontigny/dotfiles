@@ -1,4 +1,9 @@
 theme = Vesper
+background-opacity = 0.9
+background-blur = macos-glass-regular
+macos-titlebar-style = hidden
+window-padding-y = 15
+window-padding-x = 15
+font-family = "GeistMono NF"
 scrollbar = never
-macos-icon = xray
 font-size = 14
