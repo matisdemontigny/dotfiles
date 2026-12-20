@@ -106,7 +106,7 @@ gaps.outer.right =      0
 
     # ----- MY APPS -----
     alt-enter = 'exec-and-forget open -a ghostty'
-		alt-b = 'exec-and-forget open -a zen'
+		alt-b = 'exec-and-forget open -a librewolf'
 		alt-s = 'exec-and-forget open -a spotify'
 		alt-e = 'exec-and-forget open -a emacs'
 
