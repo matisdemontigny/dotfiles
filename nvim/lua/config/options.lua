@@ -3,6 +3,10 @@ local opt = vim.opt
 opt.smartcase = true
 opt.ignorecase = true
 
+opt.fillchars = { eob = " " } -- Remove the "~" at the end of buffer
+
+vim.opt.termguicolors = false
+
 opt.hlsearch = false
 
 opt.clipboard = "unnamedplus"
