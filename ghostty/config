@@ -1,4 +1,4 @@
-theme = Vesper
+theme = "Sequoia Monochrome Dark"
 background-opacity = 0.9
 background-blur = macos-glass-regular
 macos-titlebar-style = hidden
