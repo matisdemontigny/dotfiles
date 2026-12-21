@@ -8,13 +8,14 @@ return {
 		local t = require"telescope.builtin"
 		local set = vim.keymap.set
 
-		set("n", "<space>fp", t.find_files, {desc = "Find files"})
-		set("n", "<space>fg", t.git_files, {desc = "Git files"})
-		set("n", "<space>fh", t.help_tags, {desc = "Find help tag"})
-		set("n", "<space>fs", t.live_grep, {desc = "Ripgrep file"})
-		set("n", "<space>fb", t.buffers, {desc = "Find buffer"})
-		set("n", "<space>fn", function()
+		set("n", "<space>pf", t.find_files, {desc = "Project files"}) -- keymap theprimeagen
+		set("n", "<space>pg", t.git_files, {desc = "Project git files"})
+		set("n", "<space>ps", t.live_grep, {desc = "Project ripgrep"})
+		set("n", "<space>th", t.help_tags, {desc = "Find help tag"})
+		set("n", "<space>tb", t.buffers, {desc = "Find buffer"})
+		set("n", "<space>tr", t.oldfiles, {desc = "Find oldfiles"})
+		set("n", "<space>tc", function()
 			t.find_files {cwd = vim.fn.stdpath"config"}
-		end, {desc = "Find neovim files"})
+		end, {desc = "Find config files"})
 	end
 }
