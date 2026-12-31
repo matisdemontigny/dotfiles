@@ -1,6 +1,8 @@
 local set = vim.keymap.set
 vim.g.mapleader = " "
 
+set("n", "<leader>pv", "<cmd>Ex<cr>", {desc = "Open netrw"})
+
 -- write
 set("n", "<leader>s", "<cmd>w<cr>", {desc = "Write buffer to file"})
 set("n", "<leader>S", "<cmd>wa<cr>", {desc = "Write all buffers to files"})
